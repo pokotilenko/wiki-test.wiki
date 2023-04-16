@@ -1,6 +1,6 @@
 # Contents
 
-[[__TOC__]]
+[[_TOC_]]
 
 # About
 
