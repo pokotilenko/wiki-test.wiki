@@ -7,4 +7,4 @@
 Welcome to the wiki-test wiki!
 
 # Documentation
-[0.7 Docs](Documentation-0.7)
+[0.7 Docs](0.7-Documentation)
